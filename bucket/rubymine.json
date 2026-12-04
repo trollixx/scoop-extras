@@ -1,13 +1,13 @@
 {
-    "version": "2026.3-263.7307.205",
+    "version": "2026.3.1-263.8311.191",
     "description": "Cross-Platform IDE for Ruby on Rails by JetBrains.",
     "homepage": "https://www.jetbrains.com/ruby/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.jetbrains.com/store/license.html"
     },
-    "url": "https://download.jetbrains.com/ruby/RubyMine-2026.3.exe#/dl.7z",
-    "hash": "ecd1a3137656f5834ee217acc9b657db830d51e3007bb7841e33abb157d1ccd1",
+    "url": "https://download.jetbrains.com/ruby/RubyMine-2026.3.1.exe#/dl.7z",
+    "hash": "eb6f7d7dc6871360694df8a582cbe459843301b43d6ee6833f57b8ae4b0f7085",
     "extract_to": "IDE",
     "installer": {
         "script": [
