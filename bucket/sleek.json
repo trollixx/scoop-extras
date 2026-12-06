@@ -1,12 +1,12 @@
 {
-    "version": "2.2.0",
+    "version": "2.3.0",
     "description": "Open-source (FOSS) todo manager based on the todo.txt syntax",
     "homepage": "https://github.com/ransome1/sleek",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ransome1/sleek/releases/download/v2.2.0/sleek-2.2.0-win-Setup.exe#/dl.7z",
-            "hash": "sha512:3a75323095c08eb813d8f7a0bbc72e0aaa17fa254ac860be6fa4281a54e78d5c498007344997ce6eeab82d51ee1866dfa9b90f426bff5844dbecd2b61428f829"
+            "url": "https://github.com/ransome1/sleek/releases/download/v2.3.0/sleek-2.3.0-win-Setup.exe#/dl.7z",
+            "hash": "sha512:88d07c7bba820908fc8cd748c4c0b97d151157eb5c4c735bbf95fd617ccc3a78a4665f62fc5f2dd2021c12763521189bda7fa8f675045e79fed9baf0c6cb8e7d"
         }
     },
     "pre_install": [
