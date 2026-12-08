@@ -1,5 +1,5 @@
 {
-    "version": "2026.3-263.7307.258",
+    "version": "2026.3.1-263.8311.205",
     "description": "Cross-Platform IDE for .NET by JetBrains.",
     "homepage": "https://www.jetbrains.com/rider/",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.win.zip",
-            "hash": "cf865415a2d83d3aad9ace02cddbb11f1285d4e0a28b03cbdaa46338a0097196"
+            "url": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.1.win.zip",
+            "hash": "bbd9d041c11b3f6d695647e58596e43cedcc8d1e752a2cc501acabc174610d93"
         },
         "arm64": {
-            "url": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3-aarch64.win.zip",
-            "hash": "91dd608b828c9007aea18aee03a06e69e002b1182b52c7c51e845b0380d3314d"
+            "url": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.1-aarch64.win.zip",
+            "hash": "5ded480ad104f124ace84ef61fe471921ed38fd7737ffdceb36195658d3ec29d"
         }
     },
     "extract_to": "IDE",
