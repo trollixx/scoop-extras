@@ -1,5 +1,5 @@
 {
-    "version": "3.37",
+    "version": "3.37.1",
     "description": "Powerful and easy-to-use tool to edit metadata of audio files.",
     "homepage": "https://www.mp3tag.de/en/",
     "license": {
@@ -25,12 +25,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://download.mp3tag.de/mp3tagv337-x64-setup.exe#/dl.7z",
-            "hash": "6163456a43acbdb8e2d78a10f9f66366716db161b76dcd1b311dc7d1eaa75503"
+            "url": "https://download.mp3tag.de/mp3tagv3371-x64-setup.exe#/dl.7z",
+            "hash": "3009614afc18fefa91f46ef3cafc7daf31957ab338a3d9e208ff8563e145e9cb"
         },
         "32bit": {
-            "url": "https://download.mp3tag.de/mp3tagv337setup.exe#/dl.7z",
-            "hash": "6163456a43acbdb8e2d78a10f9f66366716db161b76dcd1b311dc7d1eaa75503"
+            "url": "https://download.mp3tag.de/mp3tagv3371setup.exe#/dl.7z",
+            "hash": "3009614afc18fefa91f46ef3cafc7daf31957ab338a3d9e208ff8563e145e9cb"
         }
     },
     "pre_install": [
