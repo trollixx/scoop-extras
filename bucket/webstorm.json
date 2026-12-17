@@ -1,13 +1,13 @@
 {
-    "version": "2026.3.1-263.8311.213",
+    "version": "2026.3.2-263.9005.87",
     "description": "Cross-Platform IDE for JavaScript by JetBrains.",
     "homepage": "https://www.jetbrains.com/webstorm/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.jetbrains.com/store/license.html"
     },
-    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1.exe#/dl.7z",
-    "hash": "48551dc76a1b01903e9fadb0f079dbe82118b97bdc43c15b2a5fd27bcfaa2c09",
+    "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.2.exe#/dl.7z",
+    "hash": "1a2925b26a3ec473c9bf98d2b75ec217ad2484229b5af5cbcdfe2cc4295af749",
     "extract_to": "IDE",
     "installer": {
         "script": [
