@@ -1,13 +1,13 @@
 {
-    "version": "2026.3.1-263.8311.214",
+    "version": "2026.3.2-263.9005.82",
     "description": "Cross-Platform IDE for Go by JetBrains.",
     "homepage": "https://www.jetbrains.com/goland/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.jetbrains.com/store/license.html"
     },
-    "url": "https://download.jetbrains.com/go/goland-2026.3.1.exe#/dl.7z",
-    "hash": "78850c24faff0b6b4192b9c468c8afcb0c60e8c85a5fbc25412a21f14f71f1c4",
+    "url": "https://download.jetbrains.com/go/goland-2026.3.2.exe#/dl.7z",
+    "hash": "f0d34a4edcf943167b9f958f8e68c247b8feb748c579c42e3495228b828b4d56",
     "extract_to": "IDE",
     "installer": {
         "script": [
