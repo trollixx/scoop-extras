@@ -1,16 +1,16 @@
 {
-    "version": "1.7.4",
+    "version": "1.7.7",
     "description": "An open source visual route tracking CLI tool",
     "homepage": "https://github.com/sjlleo/nexttrace",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sjlleo/nexttrace/releases/download/v1.7.4/nexttrace_windows_amd64.exe#/nexttrace.exe",
-            "hash": "2b64b03167304be22f6f7853516512dd7c848a341f694071e0a7bbca7054bfb3"
+            "url": "https://github.com/sjlleo/nexttrace/releases/download/v1.7.7/nexttrace_windows_amd64.exe#/nexttrace.exe",
+            "hash": "1f2c500fd9b44ebf63f4641e281afe89d5c4cee7c6bb0e5ea46332d6ff348411"
         },
         "arm64": {
-            "url": "https://github.com/sjlleo/nexttrace/releases/download/v1.7.4/nexttrace_windows_arm64.exe#/nexttrace.exe",
-            "hash": "5f06b3bb2fd2e76a77c053b9f5cccc5fbe8177618c33dae4c7903919c466d87a"
+            "url": "https://github.com/sjlleo/nexttrace/releases/download/v1.7.7/nexttrace_windows_arm64.exe#/nexttrace.exe",
+            "hash": "35d220ceca8a7e09ff8832a0cda1e172140d3496fc7ae0193677cdcf001f3fd6"
         }
     },
     "bin": "nexttrace.exe",
