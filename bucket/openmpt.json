@@ -1,16 +1,16 @@
 {
-    "version": "1.32.12.00",
+    "version": "1.32.13.00",
     "description": "Music tracker",
     "homepage": "https://openmpt.org",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://download.openmpt.org/archive/openmpt/1.32/OpenMPT-1.32.12.00-portable-amd64.zip",
-            "hash": "sha1:a1cfccc29bf67423a37b0250d6e10a516369baa0"
+            "url": "https://download.openmpt.org/archive/openmpt/1.32/OpenMPT-1.32.13.00-portable-amd64.zip",
+            "hash": "sha1:d952247c6ce286f37bd9a2c49db69ad6f87a20f0"
         },
         "32bit": {
-            "url": "https://download.openmpt.org/archive/openmpt/1.32/OpenMPT-1.32.12.00-portable-x86.zip",
-            "hash": "sha1:baa76f4090c00fd75a63ff42c7b35450f63751c6"
+            "url": "https://download.openmpt.org/archive/openmpt/1.32/OpenMPT-1.32.13.00-portable-x86.zip",
+            "hash": "sha1:855bf276a1d121755bcbe800a03ff37df42768dc"
         }
     },
     "pre_install": "if(!(Test-Path \"$persist_dir\\mptrack.ini\")) {New-Item \"$dir\\mptrack.ini\" | Out-Null}",
