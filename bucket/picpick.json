@@ -1,5 +1,5 @@
 {
-    "version": "7.7.1",
+    "version": "7.8.0",
     "description": "A full-featured screen capture tool, intuitive image editor, color picker and more",
     "homepage": "https://picpick.app",
     "license": {
@@ -7,7 +7,7 @@
         "url": "https://picpick.app/en/download"
     },
     "url": "https://www.picpick.org/releases/latest/picpick_portable.zip",
-    "hash": "181492ea1a0dd18e888112d5c9e892171e3beacb61960c877ae689293b58b645",
+    "hash": "7f4931c1d0bffa859e1020816296c0a3502710fc9e6e283f3dd2815f3fafd571",
     "pre_install": "if (!(Test-Path \"$persist_dir\\picpick.ini\")) { Set-Content \"$dir\\picpick.ini\" '[Setting]', 'CheckUpdate=0' -Encoding Ascii }",
     "bin": "picpick.exe",
     "shortcuts": [
