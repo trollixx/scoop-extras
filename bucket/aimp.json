@@ -1,5 +1,5 @@
 {
-    "version": "5.40.2731",
+    "version": "5.40.2732",
     "description": "Audio player",
     "homepage": "http://www.aimp.ru",
     "license": {
@@ -7,7 +7,7 @@
         "url": "http://www.aimp.ru/files/windows/EULA_lang-en.txt"
     },
     "url": "http://www.aimp.ru/?do=download.file&id=8#/dl.zip",
-    "hash": "7bf042c2178c673ed0e9041ecf11ac7cbb32d53b2a62580649066b9b80eb9e36",
+    "hash": "84b48d45f5ba3a378087c3273e99efb8305110d6ee5db27015383238f14fc3f8",
     "extract_dir": "AIMP",
     "bin": [
         "AIMP.exe",
